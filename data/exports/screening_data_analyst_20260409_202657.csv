@@ -1,0 +1,3 @@
+candidate_name,role_id,score,decision,matched_skills,missing_must_have,missing_nice_to_have,extracted_years,summary
+Ahmed Ali,data_analyst,38.75,Reject,python|sql,data-visualization|excel|statistics,pandas|power-bi|tableau,4,Matched 1/4 required skills and 1/4 optional skills. Detected 4 years vs required 2 years.
+Mona Saleh,data_analyst,38.75,Reject,python|sql,data-visualization|excel|statistics,pandas|power-bi|tableau,2,Matched 1/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.

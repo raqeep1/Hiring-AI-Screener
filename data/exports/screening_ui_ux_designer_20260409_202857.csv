@@ -1,0 +1,3 @@
+candidate_name,role_id,score,decision,matched_skills,missing_must_have,missing_nice_to_have,extracted_years,summary
+Ahmed Ali,ui_ux_designer,20.0,Reject,,figma|prototyping|ux-research|wireframing,accessibility|adobe-xd|design-system|user-testing,4,Matched 0/4 required skills and 0/4 optional skills. Detected 4 years vs required 2 years.
+Mona Saleh,ui_ux_designer,20.0,Reject,,figma|prototyping|ux-research|wireframing,accessibility|adobe-xd|design-system|user-testing,2,Matched 0/4 required skills and 0/4 optional skills. Detected 2 years vs required 2 years.

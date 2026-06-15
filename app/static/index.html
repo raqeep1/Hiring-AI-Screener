@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hiring AI Screener</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-a: #fff4e8;
+      --bg-b: #ecf8ff;
+      --card: rgba(255, 255, 255, 0.9);
+      --ink: #11304d;
+      --mute: #4a6478;
+      --line: #d8e3ec;
+      --main: #ff7f32;
+      --good: #15a36f;
+      --warn: #ec9b23;
+      --bad: #db4b4b;
+      --shadow: 0 22px 60px rgba(17, 48, 77, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Changa", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 16%, #ffd2aa 0%, transparent 30%),
+        radial-gradient(circle at 88% 13%, #cfefff 0%, transparent 34%),
+        linear-gradient(130deg, var(--bg-a), var(--bg-b));
+      min-height: 100vh;
+      padding: 16px;
+    }
+    .app {
+      width: min(1320px, 100%);
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+      animation: reveal .45s ease;
+    }
+    .hero {
+      padding: 24px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(95deg, rgba(255,127,50,0.15), rgba(21,163,111,0.15));
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(26px, 4.2vw, 40px);
+      font-weight: 800;
+    }
+    .hero p {
+      margin: 8px 0 0;
+      color: var(--mute);
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 14px;
+      padding: 14px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fff;
+      padding: 14px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+    label {
+      font-size: 13px;
+      color: var(--mute);
+      display: block;
+      margin-bottom: 6px;
+    }
+    input, textarea, select, button {
+      font-family: inherit;
+      font-size: 15px;
+    }
+    input, textarea, select {
+      width: 100%;
+      border: 1px solid #cddae5;
+      background: #fbfdff;
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+    }
+    textarea { resize: vertical; min-height: 105px; }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn {
+      border: 0;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-weight: 700;
+      cursor: pointer;
+      color: #fff;
+      background: linear-gradient(90deg, var(--main), #ff9f4d);
+      transition: transform .2s ease;
+    }
+    .btn.secondary {
+      background: linear-gradient(90deg, #1ca57a, #35c29c);
+    }
+    .btn.ghost {
+      color: var(--ink);
+      background: #eef4f9;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .status {
+      margin-top: 8px;
+      color: var(--mute);
+      min-height: 20px;
+      font-size: 14px;
+    }
+    .candidates {
+      max-height: 200px;
+      overflow-y: auto;
+      border: 1px dashed #bfd0df;
+      border-radius: 12px;
+      padding: 8px;
+      background: #fafcfe;
+    }
+    .candidate {
+      background: #fff;
+      border: 1px solid #dbe5ee;
+      border-radius: 10px;
+      padding: 7px 9px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .candidate small { color: var(--mute); }
+    .summary {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .pill {
+      border-radius: 999px;
+      font-size: 13px;
+      padding: 5px 9px;
+      font-weight: 700;
+      background: #eef4f9;
+      color: #27465f;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid #d8e4ef;
+      border-radius: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 860px;
+    }
+    th, td {
+      padding: 8px 9px;
+      border-bottom: 1px solid #ebf1f6;
+      text-align: right;
+      vertical-align: top;
+      font-size: 14px;
+    }
+    th {
+      background: #f4f8fc;
+      font-size: 13px;
+      color: #345873;
+    }
+    .decision {
+      border-radius: 999px;
+      padding: 3px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-block;
+      color: #fff;
+    }
+    .shortlist { background: var(--good); }
+    .review { background: var(--warn); }
+    .reject { background: var(--bad); }
+    .dash-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(120px, 1fr));
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .dash-box {
+      border: 1px solid #dde8f2;
+      border-radius: 12px;
+      padding: 8px;
+      background: #fbfdff;
+    }
+    .dash-box b {
+      font-size: 18px;
+      display: block;
+    }
+    .list-inline {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .list-inline li {
+      border: 1px solid #d9e6f2;
+      border-radius: 999px;
+      padding: 4px 8px;
+      background: #f7fbff;
+      font-size: 13px;
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 980px) {
+      .grid { grid-template-columns: 1fr; }
+      .row { grid-template-columns: 1fr; }
+      .dash-grid { grid-template-columns: 1fr 1fr; }
+      body { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <h1>منصة فرز السير الذاتية بالذكاء الاصطناعي</h1>
+      <p>رفع ملفات CV مباشرة (PDF/DOCX/TXT) + تصنيف المرشحين + لوحة إحصائيات Hiring</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>إعداد الوظيفة</h2>
+        <label for="roleSelect">الدور الوظيفي</label>
+        <select id="roleSelect"></select>
+        <div class="row">
+          <div>
+            <label for="requiredYears">سنوات الخبرة المطلوبة</label>
+            <input id="requiredYears" type="number" min="0" max="25" value="2">
+          </div>
+          <div>
+            <label for="exportCsv">التصدير CSV</label>
+            <select id="exportCsv">
+              <option value="yes">نعم</option>
+              <option value="no">لا</option>
+            </select>
+          </div>
+        </div>
+        <label for="jobDescription">الوصف الوظيفي (اختياري)</label>
+        <textarea id="jobDescription" placeholder="ألصق وصف الوظيفة لرفع دقة المطابقة..."></textarea>
+
+        <hr style="border:none;border-top:1px solid #e3ecf4;margin:12px 0;">
+        <h2 style="font-size:18px;">إضافة مرشح يدويًا</h2>
+        <label for="candidateName">اسم المرشح</label>
+        <input id="candidateName" placeholder="مثال: Ahmed Ali">
+        <label for="resumeText">نص السيرة الذاتية</label>
+        <textarea id="resumeText" placeholder="ألصق نص CV هنا..."></textarea>
+        <div class="row">
+          <button id="addCandidateBtn" class="btn">إضافة للقائمة</button>
+          <button id="clearCandidatesBtn" class="btn ghost">مسح الكل</button>
+        </div>
+
+        <hr style="border:none;border-top:1px solid #e3ecf4;margin:12px 0;">
+        <h2 style="font-size:18px;">رفع CV من ملفات</h2>
+        <label for="resumeFiles">اختر ملفات PDF أو DOCX أو TXT</label>
+        <input id="resumeFiles" type="file" accept=".pdf,.docx,.txt" multiple>
+        <button id="uploadFilesBtn" class="btn secondary">رفع وإضافة للقائمة</button>
+        <div class="status" id="statusText"></div>
+      </article>
+
+      <article class="card">
+        <h2>قائمة المرشحين</h2>
+        <div id="candidatesList" class="candidates"></div>
+        <div style="margin-top:10px;" class="row">
+          <button id="runScreeningBtn" class="btn secondary">تشغيل الفرز الذكي</button>
+          <button id="loadDemoBtn" class="btn ghost">تحميل بيانات تجريبية</button>
+        </div>
+
+        <hr style="border:none;border-top:1px solid #e3ecf4;margin:14px 0;">
+        <h2>نتائج الفرز</h2>
+        <div class="summary" id="summary"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>المرشح</th>
+                <th>الدرجة</th>
+                <th>القرار</th>
+                <th>المهارات المطابقة</th>
+                <th>المهارات الناقصة</th>
+                <th>أسئلة مقابلة</th>
+              </tr>
+            </thead>
+            <tbody id="resultsBody"></tbody>
+          </table>
+        </div>
+
+        <hr style="border:none;border-top:1px solid #e3ecf4;margin:14px 0;">
+        <h2>Hiring Dashboard</h2>
+        <div class="dash-grid" id="dashboardCards"></div>
+        <label>أكثر المهارات المطلوبة غير المتوفرة</label>
+        <ul class="list-inline" id="missingSkillsList"></ul>
+        <label style="margin-top:10px;">إحصائيات حسب الدور الوظيفي</label>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>الدور</th>
+                <th>مرشحين</th>
+                <th>متوسط الدرجة</th>
+                <th>Shortlist</th>
+                <th>Review</th>
+                <th>Reject</th>
+              </tr>
+            </thead>
+            <tbody id="roleStatsBody"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    const roleSelect = document.getElementById("roleSelect");
+    const requiredYears = document.getElementById("requiredYears");
+    const exportCsv = document.getElementById("exportCsv");
+    const candidateName = document.getElementById("candidateName");
+    const resumeText = document.getElementById("resumeText");
+    const resumeFiles = document.getElementById("resumeFiles");
+    const addCandidateBtn = document.getElementById("addCandidateBtn");
+    const uploadFilesBtn = document.getElementById("uploadFilesBtn");
+    const clearCandidatesBtn = document.getElementById("clearCandidatesBtn");
+    const runScreeningBtn = document.getElementById("runScreeningBtn");
+    const loadDemoBtn = document.getElementById("loadDemoBtn");
+    const candidatesList = document.getElementById("candidatesList");
+    const statusText = document.getElementById("statusText");
+    const resultsBody = document.getElementById("resultsBody");
+    const summary = document.getElementById("summary");
+    const dashboardCards = document.getElementById("dashboardCards");
+    const missingSkillsList = document.getElementById("missingSkillsList");
+    const roleStatsBody = document.getElementById("roleStatsBody");
+
+    const candidates = [];
+    let roles = [];
+
+    function setStatus(message) {
+      statusText.textContent = message;
+    }
+
+    function renderCandidates() {
+      candidatesList.innerHTML = "";
+      if (!candidates.length) {
+        candidatesList.innerHTML = "<small>لا يوجد مرشحون بعد.</small>";
+        return;
+      }
+      candidates.forEach((candidate, index) => {
+        const item = document.createElement("div");
+        item.className = "candidate";
+        item.innerHTML = `
+          <div>
+            <strong>${candidate.name}</strong>
+            <small> | ${candidate.resume_text.length} حرف</small>
+          </div>
+          <button class="btn ghost" style="padding:4px 8px;" data-index="${index}">حذف</button>
+        `;
+        candidatesList.appendChild(item);
+      });
+      Array.from(candidatesList.querySelectorAll("button[data-index]")).forEach((button) => {
+        button.addEventListener("click", () => {
+          const i = Number(button.dataset.index);
+          candidates.splice(i, 1);
+          renderCandidates();
+        });
+      });
+    }
+
+    function decisionClass(decision) {
+      if (decision === "Shortlist") return "shortlist";
+      if (decision === "Review") return "review";
+      return "reject";
+    }
+
+    function renderResults(data) {
+      summary.innerHTML = `
+        <span class="pill">إجمالي: ${data.total_candidates}</span>
+        <span class="pill">Shortlist: ${data.shortlisted}</span>
+        <span class="pill">Review: ${data.review}</span>
+        <span class="pill">Reject: ${data.rejected}</span>
+        <span class="pill">${data.export_file ? "CSV: " + data.export_file : "بدون CSV"}</span>
+      `;
+      resultsBody.innerHTML = "";
+      data.results.forEach((row) => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${row.candidate_name}</td>
+          <td>${row.score}</td>
+          <td><span class="decision ${decisionClass(row.decision)}">${row.decision}</span></td>
+          <td>${row.matched_skills.join(", ") || "-"}</td>
+          <td>${row.missing_must_have.join(", ") || "-"}</td>
+          <td>${(row.interview_questions || []).slice(0, 2).join(" | ") || "-"}</td>
+        `;
+        resultsBody.appendChild(tr);
+      });
+    }
+
+    function renderDashboard(data) {
+      dashboardCards.innerHTML = `
+        <div class="dash-box"><small>عدد عمليات الفرز</small><b>${data.total_runs || 0}</b></div>
+        <div class="dash-box"><small>إجمالي المرشحين</small><b>${data.total_candidates || 0}</b></div>
+        <div class="dash-box"><small>متوسط الدرجة</small><b>${data.average_score || 0}</b></div>
+        <div class="dash-box"><small>Shortlist / Review / Reject</small><b>${data.decision_breakdown.shortlisted} / ${data.decision_breakdown.review} / ${data.decision_breakdown.rejected}</b></div>
+      `;
+
+      missingSkillsList.innerHTML = "";
+      const missing = data.top_missing_skills || [];
+      if (!missing.length) {
+        missingSkillsList.innerHTML = "<li>لا توجد بيانات بعد</li>";
+      } else {
+        missing.forEach((item) => {
+          const li = document.createElement("li");
+          li.textContent = `${item.skill} (${item.count})`;
+          missingSkillsList.appendChild(li);
+        });
+      }
+
+      roleStatsBody.innerHTML = "";
+      const rolesStats = data.by_role || [];
+      if (!rolesStats.length) {
+        roleStatsBody.innerHTML = `<tr><td colspan="6">لا توجد بيانات أدوار بعد</td></tr>`;
+      } else {
+        rolesStats.forEach((row) => {
+          const tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td>${row.role_id}</td>
+            <td>${row.total_candidates}</td>
+            <td>${row.average_score}</td>
+            <td>${row.shortlisted}</td>
+            <td>${row.review}</td>
+            <td>${row.rejected}</td>
+          `;
+          roleStatsBody.appendChild(tr);
+        });
+      }
+    }
+
+    async function loadRoles() {
+      try {
+        const response = await fetch("/api/roles");
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || "roles error");
+        roles = data.roles || [];
+        roleSelect.innerHTML = roles.map((role) =>
+          `<option value="${role.role_id}">${role.title}</option>`
+        ).join("");
+        if (roles[0]) requiredYears.value = roles[0].default_required_years;
+        roleSelect.addEventListener("change", () => {
+          const selected = roles.find((role) => role.role_id === roleSelect.value);
+          if (selected) requiredYears.value = selected.default_required_years;
+        });
+      } catch (error) {
+        setStatus("فشل تحميل الأدوار الوظيفية.");
+      }
+    }
+
+    async function loadDashboard() {
+      try {
+        const response = await fetch("/api/dashboard/overview");
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || "dashboard error");
+        renderDashboard(data);
+      } catch (error) {
+        dashboardCards.innerHTML = `<div class="dash-box"><small>خطأ</small><b>تعذر تحميل الـ Dashboard</b></div>`;
+      }
+    }
+
+    addCandidateBtn.addEventListener("click", () => {
+      const name = candidateName.value.trim();
+      const text = resumeText.value.trim();
+      if (name.length < 2 || text.length < 40) {
+        setStatus("اكتب اسم المرشح ونص سيرة أطول.");
+        return;
+      }
+      candidates.push({ name, resume_text: text });
+      candidateName.value = "";
+      resumeText.value = "";
+      setStatus(`تمت إضافة ${name}.`);
+      renderCandidates();
+    });
+
+    uploadFilesBtn.addEventListener("click", async () => {
+      const files = resumeFiles.files;
+      if (!files || !files.length) {
+        setStatus("اختر ملفًا واحدًا على الأقل.");
+        return;
+      }
+      setStatus("جاري رفع وتحليل الملفات...");
+      try {
+        const formData = new FormData();
+        Array.from(files).forEach((file) => formData.append("files", file));
+        const response = await fetch("/api/candidates/upload-batch", {
+          method: "POST",
+          body: formData
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || "upload failed");
+
+        (data.candidates || []).forEach((candidate) => candidates.push(candidate));
+        renderCandidates();
+        resumeFiles.value = "";
+        const errorText = (data.errors || []).slice(0, 2).join(" | ");
+        setStatus(`تمت إضافة ${data.files_processed} ملف. فشل ${data.files_failed}. ${errorText}`);
+      } catch (error) {
+        setStatus("خطأ أثناء الرفع: " + error.message);
+      }
+    });
+
+    clearCandidatesBtn.addEventListener("click", () => {
+      candidates.length = 0;
+      renderCandidates();
+      setStatus("تم مسح قائمة المرشحين.");
+    });
+
+    loadDemoBtn.addEventListener("click", () => {
+      candidates.length = 0;
+      candidates.push({
+        name: "Ahmed Ali",
+        resume_text: "Backend engineer with 4 years experience in Python, SQL, API design and Git. Built services using Docker, FastAPI, AWS and Redis."
+      });
+      candidates.push({
+        name: "Mona Saleh",
+        resume_text: "Backend developer with 2 years experience, SQL, Git and Python. Worked on APIs and testing but limited Docker experience."
+      });
+      renderCandidates();
+      setStatus("تم تحميل بيانات تجريبية.");
+    });
+
+    runScreeningBtn.addEventListener("click", async () => {
+      if (!candidates.length) {
+        setStatus("أضف مرشحًا واحدًا على الأقل.");
+        return;
+      }
+      setStatus("جاري تحليل السير الذاتية...");
+      try {
+        const payload = {
+          role_id: roleSelect.value,
+          required_years: Number(requiredYears.value),
+          job_description: document.getElementById("jobDescription").value.trim(),
+          export_csv: exportCsv.value === "yes",
+          candidates
+        };
+        const response = await fetch("/api/screen/batch", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || "screening failed");
+        renderResults(data);
+        await loadDashboard();
+        setStatus("اكتمل الفرز بنجاح.");
+      } catch (error) {
+        setStatus("حدث خطأ أثناء الفرز: " + error.message);
+      }
+    });
+
+    renderCandidates();
+    loadRoles();
+    loadDashboard();
+  </script>
+</body>
+</html>

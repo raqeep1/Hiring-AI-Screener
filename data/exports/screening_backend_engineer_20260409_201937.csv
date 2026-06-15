@@ -1,0 +1,2 @@
+candidate_name,role_id,score,decision,matched_skills,missing_must_have,missing_nice_to_have,extracted_years,summary
+Mohammed Mohammed Ali Ali Alsalafi CV,backend_engineer,32.5,Reject,python|sql,api|git,aws|docker|fastapi|redis,0,Matched 2/4 required skills and 0/4 optional skills. Detected 0 years vs required 2 years.

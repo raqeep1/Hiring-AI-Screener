@@ -1,0 +1,823 @@
+[
+  {
+    "run_id": "fbd1c8b5-a915-4e63-a0c1-eb0c686e8245",
+    "timestamp_utc": "2026-04-09T20:19:37.378634+00:00",
+    "role_id": "backend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Mohammed Mohammed Ali Ali Alsalafi CV",
+        "role_id": "backend_engineer",
+        "score": 32.5,
+        "decision": "Reject",
+        "matched_skills": [
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "api",
+          "git"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "docker",
+          "fastapi",
+          "redis"
+        ],
+        "extracted_years": 0,
+        "summary": "Matched 2/4 required skills and 0/4 optional skills. Detected 0 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used api and the impact you delivered.",
+          "Explain a project where you used git and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "6f0afbe4-d242-4523-b59d-4cd64c87b509",
+    "timestamp_utc": "2026-04-09T20:20:18.905966+00:00",
+    "role_id": "backend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "backend_engineer",
+        "score": 95.0,
+        "decision": "Shortlist",
+        "matched_skills": [
+          "api",
+          "aws",
+          "docker",
+          "fastapi",
+          "git",
+          "python",
+          "redis",
+          "sql"
+        ],
+        "missing_must_have": [],
+        "missing_nice_to_have": [],
+        "extracted_years": 4,
+        "summary": "Matched 4/4 required skills and 4/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "backend_engineer",
+        "score": 66.25,
+        "decision": "Review",
+        "matched_skills": [
+          "docker",
+          "git",
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "api"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "fastapi",
+          "redis"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 3/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used api and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "4e363b30-b9df-4d04-8411-677e260678e8",
+    "timestamp_utc": "2026-04-09T20:24:27.043975+00:00",
+    "role_id": "backend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "backend_engineer",
+        "score": 66.25,
+        "decision": "Review",
+        "matched_skills": [
+          "docker",
+          "git",
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "api"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "fastapi",
+          "redis"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 3/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used api and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "c581187e-8388-427e-8dbb-176ce4dbbb5c",
+    "timestamp_utc": "2026-04-09T20:24:57.273745+00:00",
+    "role_id": "backend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "backend_engineer",
+        "score": 95.0,
+        "decision": "Shortlist",
+        "matched_skills": [
+          "api",
+          "aws",
+          "docker",
+          "fastapi",
+          "git",
+          "python",
+          "redis",
+          "sql"
+        ],
+        "missing_must_have": [],
+        "missing_nice_to_have": [],
+        "extracted_years": 4,
+        "summary": "Matched 4/4 required skills and 4/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "backend_engineer",
+        "score": 66.25,
+        "decision": "Review",
+        "matched_skills": [
+          "docker",
+          "git",
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "api"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "fastapi",
+          "redis"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 3/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used api and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "bab4a9b5-a081-4ac4-a695-2da29761bab0",
+    "timestamp_utc": "2026-04-09T20:26:33.027005+00:00",
+    "role_id": "frontend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "frontend_engineer",
+        "score": 25.0,
+        "decision": "Reject",
+        "matched_skills": [
+          "testing"
+        ],
+        "missing_must_have": [
+          "css",
+          "html",
+          "javascript",
+          "react"
+        ],
+        "missing_nice_to_have": [
+          "figma",
+          "nextjs",
+          "typescript"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 0/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used css and the impact you delivered.",
+          "Explain a project where you used html and the impact you delivered.",
+          "Explain a project where you used javascript and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "frontend_engineer",
+        "score": 20.0,
+        "decision": "Reject",
+        "matched_skills": [],
+        "missing_must_have": [
+          "css",
+          "html",
+          "javascript",
+          "react"
+        ],
+        "missing_nice_to_have": [
+          "figma",
+          "nextjs",
+          "testing",
+          "typescript"
+        ],
+        "extracted_years": 4,
+        "summary": "Matched 0/4 required skills and 0/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used css and the impact you delivered.",
+          "Explain a project where you used html and the impact you delivered.",
+          "Explain a project where you used javascript and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "cddb46d4-1940-498b-9b08-68d25922d4a7",
+    "timestamp_utc": "2026-04-09T20:26:49.590092+00:00",
+    "role_id": "devops_engineer",
+    "required_years": 3,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "devops_engineer",
+        "score": 52.5,
+        "decision": "Reject",
+        "matched_skills": [
+          "aws",
+          "docker",
+          "git"
+        ],
+        "missing_must_have": [
+          "ci/cd",
+          "linux"
+        ],
+        "missing_nice_to_have": [
+          "kubernetes",
+          "monitoring",
+          "terraform"
+        ],
+        "extracted_years": 4,
+        "summary": "Matched 2/4 required skills and 1/4 optional skills. Detected 4 years vs required 3 years.",
+        "interview_questions": [
+          "Explain a project where you used ci/cd and the impact you delivered.",
+          "Explain a project where you used linux and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "devops_engineer",
+        "score": 42.5,
+        "decision": "Reject",
+        "matched_skills": [
+          "docker",
+          "git"
+        ],
+        "missing_must_have": [
+          "ci/cd",
+          "linux"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "kubernetes",
+          "monitoring",
+          "terraform"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 2/4 required skills and 0/4 optional skills. Detected 2 years vs required 3 years.",
+        "interview_questions": [
+          "Explain a project where you used ci/cd and the impact you delivered.",
+          "Explain a project where you used linux and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "620e7973-f6bb-4227-a115-1f06a395443f",
+    "timestamp_utc": "2026-04-09T20:26:57.709137+00:00",
+    "role_id": "data_analyst",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "data_analyst",
+        "score": 38.75,
+        "decision": "Reject",
+        "matched_skills": [
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "data-visualization",
+          "excel",
+          "statistics"
+        ],
+        "missing_nice_to_have": [
+          "pandas",
+          "power-bi",
+          "tableau"
+        ],
+        "extracted_years": 4,
+        "summary": "Matched 1/4 required skills and 1/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used data-visualization and the impact you delivered.",
+          "Explain a project where you used excel and the impact you delivered.",
+          "Explain a project where you used statistics and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "data_analyst",
+        "score": 38.75,
+        "decision": "Reject",
+        "matched_skills": [
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "data-visualization",
+          "excel",
+          "statistics"
+        ],
+        "missing_nice_to_have": [
+          "pandas",
+          "power-bi",
+          "tableau"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 1/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used data-visualization and the impact you delivered.",
+          "Explain a project where you used excel and the impact you delivered.",
+          "Explain a project where you used statistics and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "8c51c061-3efd-42c5-9fef-96929576b0bc",
+    "timestamp_utc": "2026-04-09T20:27:10.074078+00:00",
+    "role_id": "backend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "backend_engineer",
+        "score": 95.0,
+        "decision": "Shortlist",
+        "matched_skills": [
+          "api",
+          "aws",
+          "docker",
+          "fastapi",
+          "git",
+          "python",
+          "redis",
+          "sql"
+        ],
+        "missing_must_have": [],
+        "missing_nice_to_have": [],
+        "extracted_years": 4,
+        "summary": "Matched 4/4 required skills and 4/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "backend_engineer",
+        "score": 66.25,
+        "decision": "Review",
+        "matched_skills": [
+          "docker",
+          "git",
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "api"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "fastapi",
+          "redis"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 3/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used api and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "5daf2f2e-d100-48e4-a30a-a5298576943f",
+    "timestamp_utc": "2026-04-09T20:28:57.008210+00:00",
+    "role_id": "ui_ux_designer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "ui_ux_designer",
+        "score": 20.0,
+        "decision": "Reject",
+        "matched_skills": [],
+        "missing_must_have": [
+          "figma",
+          "prototyping",
+          "ux-research",
+          "wireframing"
+        ],
+        "missing_nice_to_have": [
+          "accessibility",
+          "adobe-xd",
+          "design-system",
+          "user-testing"
+        ],
+        "extracted_years": 4,
+        "summary": "Matched 0/4 required skills and 0/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used figma and the impact you delivered.",
+          "Explain a project where you used prototyping and the impact you delivered.",
+          "Explain a project where you used ux-research and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "ui_ux_designer",
+        "score": 20.0,
+        "decision": "Reject",
+        "matched_skills": [],
+        "missing_must_have": [
+          "figma",
+          "prototyping",
+          "ux-research",
+          "wireframing"
+        ],
+        "missing_nice_to_have": [
+          "accessibility",
+          "adobe-xd",
+          "design-system",
+          "user-testing"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 0/4 required skills and 0/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used figma and the impact you delivered.",
+          "Explain a project where you used prototyping and the impact you delivered.",
+          "Explain a project where you used ux-research and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "de2171d6-1e08-4fdc-a186-e8eae797b2ee",
+    "timestamp_utc": "2026-04-09T20:29:05.256909+00:00",
+    "role_id": "frontend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "frontend_engineer",
+        "score": 25.0,
+        "decision": "Reject",
+        "matched_skills": [
+          "testing"
+        ],
+        "missing_must_have": [
+          "css",
+          "html",
+          "javascript",
+          "react"
+        ],
+        "missing_nice_to_have": [
+          "figma",
+          "nextjs",
+          "typescript"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 0/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used css and the impact you delivered.",
+          "Explain a project where you used html and the impact you delivered.",
+          "Explain a project where you used javascript and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "frontend_engineer",
+        "score": 20.0,
+        "decision": "Reject",
+        "matched_skills": [],
+        "missing_must_have": [
+          "css",
+          "html",
+          "javascript",
+          "react"
+        ],
+        "missing_nice_to_have": [
+          "figma",
+          "nextjs",
+          "testing",
+          "typescript"
+        ],
+        "extracted_years": 4,
+        "summary": "Matched 0/4 required skills and 0/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used css and the impact you delivered.",
+          "Explain a project where you used html and the impact you delivered.",
+          "Explain a project where you used javascript and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "a250b377-ca9a-4b33-ad41-786d823d73cd",
+    "timestamp_utc": "2026-04-09T20:29:13.823514+00:00",
+    "role_id": "devops_engineer",
+    "required_years": 3,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "devops_engineer",
+        "score": 52.5,
+        "decision": "Reject",
+        "matched_skills": [
+          "aws",
+          "docker",
+          "git"
+        ],
+        "missing_must_have": [
+          "ci/cd",
+          "linux"
+        ],
+        "missing_nice_to_have": [
+          "kubernetes",
+          "monitoring",
+          "terraform"
+        ],
+        "extracted_years": 4,
+        "summary": "Matched 2/4 required skills and 1/4 optional skills. Detected 4 years vs required 3 years.",
+        "interview_questions": [
+          "Explain a project where you used ci/cd and the impact you delivered.",
+          "Explain a project where you used linux and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "devops_engineer",
+        "score": 42.5,
+        "decision": "Reject",
+        "matched_skills": [
+          "docker",
+          "git"
+        ],
+        "missing_must_have": [
+          "ci/cd",
+          "linux"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "kubernetes",
+          "monitoring",
+          "terraform"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 2/4 required skills and 0/4 optional skills. Detected 2 years vs required 3 years.",
+        "interview_questions": [
+          "Explain a project where you used ci/cd and the impact you delivered.",
+          "Explain a project where you used linux and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "37d14645-6d44-4d9f-946b-7250040c4514",
+    "timestamp_utc": "2026-04-09T20:29:23.908453+00:00",
+    "role_id": "backend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "backend_engineer",
+        "score": 95.0,
+        "decision": "Shortlist",
+        "matched_skills": [
+          "api",
+          "aws",
+          "docker",
+          "fastapi",
+          "git",
+          "python",
+          "redis",
+          "sql"
+        ],
+        "missing_must_have": [],
+        "missing_nice_to_have": [],
+        "extracted_years": 4,
+        "summary": "Matched 4/4 required skills and 4/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "backend_engineer",
+        "score": 66.25,
+        "decision": "Review",
+        "matched_skills": [
+          "docker",
+          "git",
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "api"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "fastapi",
+          "redis"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 3/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used api and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "01236d0d-e388-4fef-8ad4-6a882ee2ff59",
+    "timestamp_utc": "2026-04-09T20:29:25.118744+00:00",
+    "role_id": "backend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "backend_engineer",
+        "score": 95.0,
+        "decision": "Shortlist",
+        "matched_skills": [
+          "api",
+          "aws",
+          "docker",
+          "fastapi",
+          "git",
+          "python",
+          "redis",
+          "sql"
+        ],
+        "missing_must_have": [],
+        "missing_nice_to_have": [],
+        "extracted_years": 4,
+        "summary": "Matched 4/4 required skills and 4/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "backend_engineer",
+        "score": 66.25,
+        "decision": "Review",
+        "matched_skills": [
+          "docker",
+          "git",
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "api"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "fastapi",
+          "redis"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 3/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used api and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  },
+  {
+    "run_id": "1871cb58-5c55-48f3-9b5d-ae0196126f1c",
+    "timestamp_utc": "2026-04-09T20:29:25.986972+00:00",
+    "role_id": "backend_engineer",
+    "required_years": 2,
+    "job_description_len": 0,
+    "results": [
+      {
+        "candidate_name": "Ahmed Ali",
+        "role_id": "backend_engineer",
+        "score": 95.0,
+        "decision": "Shortlist",
+        "matched_skills": [
+          "api",
+          "aws",
+          "docker",
+          "fastapi",
+          "git",
+          "python",
+          "redis",
+          "sql"
+        ],
+        "missing_must_have": [],
+        "missing_nice_to_have": [],
+        "extracted_years": 4,
+        "summary": "Matched 4/4 required skills and 4/4 optional skills. Detected 4 years vs required 2 years.",
+        "interview_questions": [
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      },
+      {
+        "candidate_name": "Mona Saleh",
+        "role_id": "backend_engineer",
+        "score": 66.25,
+        "decision": "Review",
+        "matched_skills": [
+          "docker",
+          "git",
+          "python",
+          "sql"
+        ],
+        "missing_must_have": [
+          "api"
+        ],
+        "missing_nice_to_have": [
+          "aws",
+          "fastapi",
+          "redis"
+        ],
+        "extracted_years": 2,
+        "summary": "Matched 3/4 required skills and 1/4 optional skills. Detected 2 years vs required 2 years.",
+        "interview_questions": [
+          "Explain a project where you used api and the impact you delivered.",
+          "Walk us through your strongest project and the measurable outcomes.",
+          "How do you prioritize tasks when deadlines are tight and requirements change?"
+        ]
+      }
+    ]
+  }
+]
